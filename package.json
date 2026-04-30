@@ -1,0 +1,60 @@
+{
+  "name": "productscribe-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for AI-powered WooCommerce product content generation, SEO optimization, and bulk management",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "productscribe-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build",
+    "prepublishOnly": "npm run rebuild"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "woocommerce",
+    "wordpress",
+    "ai",
+    "seo",
+    "product-content",
+    "claude",
+    "content-generation",
+    "ecommerce"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vishalkakadiya/productscribe-mcp-server.git"
+  },
+  "homepage": "https://github.com/vishalkakadiya/productscribe-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/vishalkakadiya/productscribe-mcp-server/issues"
+  },
+  "author": "Vishal Kakadiya <vishalkakadiya123@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "axios": "^1.7.9",
+    "express": "^5.2.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

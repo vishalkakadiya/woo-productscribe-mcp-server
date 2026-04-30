@@ -1,0 +1,20 @@
+[build]
+builder = "dockerfile"
+
+[deploy]
+startCommand = "node dist/index.js"
+healthcheckPath = "/health"
+healthcheckTimeout = 30
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
+
+[[services]]
+name = "productscribe-mcp"
+
+[services.variables]
+TRANSPORT = "http"
+PORT = "3000"
+# Set these in Railway dashboard:
+# WC_STORE_URL = "https://yourstore.com"
+# WC_CONSUMER_KEY = "ck_..."
+# WC_CONSUMER_SECRET = "cs_..."
