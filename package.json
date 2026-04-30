@@ -37,11 +37,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/vishalkakadiya/productscribe-mcp-server.git"
+    "url": "https://github.com/vishalkakadiya/woo-productscribe-mcp-server.git"
   },
-  "homepage": "https://github.com/vishalkakadiya/productscribe-mcp-server#readme",
+  "homepage": "https://github.com/vishalkakadiya/woo-productscribe-mcp-server#readme",
   "bugs": {
-    "url": "https://github.com/vishalkakadiya/productscribe-mcp-server/issues"
+    "url": "https://github.com/vishalkakadiya/woo-productscribe-mcp-server/issues"
   },
   "author": "Vishal Kakadiya <vishalkakadiya123@gmail.com>",
   "license": "MIT",

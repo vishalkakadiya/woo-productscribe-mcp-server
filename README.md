@@ -45,8 +45,8 @@ AI-powered WooCommerce product content generator, SEO optimizer, and bulk conten
 ### 2. Install & Build
 
 ```bash
-git clone <repo>
-cd productscribe-mcp-server
+git clone https://github.com/vishalkakadiya/woo-productscribe-mcp-server
+cd woo-productscribe-mcp-server
 npm install
 npm run build
 ```
@@ -68,7 +68,7 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json`:
   "mcpServers": {
     "productscribe": {
       "command": "node",
-      "args": ["/absolute/path/to/productscribe-mcp-server/dist/index.js"],
+      "args": ["/absolute/path/to/woo-productscribe-mcp-server/dist/index.js"],
       "env": {
         "WC_STORE_URL": "https://yourstore.com",
         "WC_CONSUMER_KEY": "ck_xxxxxxxxxxxxxxxxxxxx",
